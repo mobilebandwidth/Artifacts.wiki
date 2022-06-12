@@ -7,7 +7,7 @@ Here we will introduce the hardware/software configurations of our standard devi
 + Processor: HUAWEI Kirin 990
 + OS: HarmonyOS 2.0.0
 + WiFi Network: Tsinghua-5G network (WiFi 5, 5-GHz Frequency Band).
-+ 4G/5G Network: Currently, our standard device is not equipped with a SIM card so only WiFi access is available. Nevertheless, we will soon make the 4G/5G access available for evaluation.
++ 4G/5G Network: Currently, our standard device is not equipped with a SIM card so only WiFi access is available. Nevertheless, we will soon (in 3-5 days) make the 4G/5G access available for evaluation.
 
 ## Access and Evaluation
 
