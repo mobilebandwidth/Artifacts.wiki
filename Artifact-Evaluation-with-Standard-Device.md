@@ -22,7 +22,7 @@ Password: qbf2xy55
 ```
 
 ## Evaluation
-### Evaluation Under the Certain Network
+### Evaluation Under a Certain Network
 Upon accessing the laptop,
 1. Open the folder `scrcpy-win64-v1.24` on the Desktop (placed in the center-right of the screen).
 2. Double click the `scrcpy.exe`, then you will see the screen of the phone.
