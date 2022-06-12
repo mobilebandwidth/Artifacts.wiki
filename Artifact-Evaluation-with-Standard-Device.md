@@ -1,5 +1,5 @@
 In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made the WiFi network available for testing.
-However, our standard device is currently not equipped with a SIM card， so 4G/5G networks are temporarily unavailable. Nevertheless, we will soon get 4G/5G prepared for evaluation in 3-5 days.
+However, our standard device is currently not equipped with a SIM card, so 4G/5G networks are temporarily unavailable. Nevertheless, we will soon get 4G/5G prepared for evaluation in 3-5 days.
 Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
 
 ## Hardware and Software Configurations
