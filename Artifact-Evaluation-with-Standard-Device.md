@@ -13,7 +13,7 @@ Below we will introduce the hardware/software configurations of our standard dev
 
 Note that we recommend you perform bandwidth tests **under the WiFi network before 4G and 5G networks**. This is because you need the user name and password (which are our private accounts) to log in WiFi network. Thus, if you want to test WiFi again after you turn the WiFi off, please contact us and we will make the WiFi network available for you as soon as possible, and inform you by email.
 
-## Connect to Standard Device
+## Connecting to Standard Device
 
 The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of Teamviewer from the official website, otherwise, you could fail to connect to the standard device.
 ```
@@ -21,7 +21,7 @@ ID: 548 730 136
 Password: qbf2xy55
 ```
 
-## Evaluation
+## Evaluating Swiftest
 ### Evaluation Under a Certain Network
 Upon accessing the laptop,
 1. Open the folder `scrcpy-win64-v1.24` on the Desktop (placed in the center-right of the screen).
