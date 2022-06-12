@@ -25,7 +25,7 @@ Upon accessing the laptop,
 5. Quit BTS-APP, wait 1-2 seconds, open Swiftest and again click `START` button, wait for 1-2 seconds to see the result.
 6. Quit Swiftest. You can also perform bandwidth tests using Speedtest for general comparisons. But this is not necessary for evaluation. 
 
-To better facilitate your evaluation, we recorded a short video as a tutorial, which can be found [here](https://www.youtube.com/watch?v=vC4aGSWBCo8)
+To better facilitate your evaluation, we recorded a short video as a tutorial, which can be found [here](https://www.youtube.com/watch?v=vC4aGSWBCo8).
 
 
   
