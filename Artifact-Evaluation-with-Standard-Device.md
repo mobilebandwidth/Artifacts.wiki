@@ -1,5 +1,4 @@
-In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made the WiFi network available for testing.
-However, our standard device is currently not equipped with a SIM card, so 4G/5G networks are temporarily unavailable. Nevertheless, we will soon get 4G/5G prepared for evaluation in 3-5 days.
+In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made WiFi, 4G, and 5G network available for testing.
 Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
 
 ## Hardware and Software Configurations
@@ -9,7 +8,8 @@ Below we will introduce the hardware/software configurations of our standard dev
 + Processor: HUAWEI Kirin 990
 + OS: HarmonyOS 2.0.0
 + WiFi Network: Tsinghua-5G network (public WiFi, WiFi 5, 5-GHz Frequency Band).
-+ 4G/5G Network: Coming soon :)
++ 5G Network: China Mobile (around 700 Mbps).
++ 4G Network: China Mobile (around 50 Mbps).
 
 ## Access and Evaluation
 
