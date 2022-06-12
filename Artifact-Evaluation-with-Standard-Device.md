@@ -6,7 +6,7 @@ Below we will introduce the hardware/software configurations of our standard dev
 + Device: HUAWEI HONOR V30
 + Model: OXF-AN00
 + Processor: HUAWEI Kirin 990
-+ OS: HarmonyOS 2.0.0
++ OS: HarmonyOS 2.0.0 (a variant of Android)
 + WiFi Network: Tsinghua-5G network (public WiFi, WiFi 5, 5-GHz Frequency Band).
 + 5G Network: China Mobile (around 700 Mbps).
 + 4G Network: China Mobile (around 50 Mbps).
