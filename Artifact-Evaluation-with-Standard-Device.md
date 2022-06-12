@@ -1,4 +1,6 @@
-Here we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
+In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made the WiFi network available for testing.
+However, our standard device is currently not equipped with a SIM card， so 4G/5G networks are temporarily unavailable. Nevertheless, we will soon get 4G/5G prepared for evaluation in 3-5 days.
+Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
 
 ## Hardware and Software Configurations
 
@@ -6,12 +8,12 @@ Here we will introduce the hardware/software configurations of our standard devi
 + Model: OXF-AN00
 + Processor: HUAWEI Kirin 990
 + OS: HarmonyOS 2.0.0
-+ WiFi Network: Tsinghua-5G network (WiFi 5, 5-GHz Frequency Band).
-+ 4G/5G Network: Currently, our standard device is not equipped with a SIM card so only WiFi access is available. Nevertheless, we will soon (in 3-5 days) make the 4G/5G access available for evaluation.
++ WiFi Network: Tsinghua-5G network (public WiFi, WiFi 5, 5-GHz Frequency Band).
++ 4G/5G Network: Coming soon :)
 
 ## Access and Evaluation
 
-The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password.
+The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of Teamviewer from the official website, otherwise, you could fail to connect to the standard device.
 ```
 ID: 548 730 136
 Password: ugwjjtc1
