@@ -18,7 +18,7 @@ Note that we recommend you perform bandwidth tests **under the WiFi network befo
 The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of Teamviewer from the official website, otherwise, you could fail to connect to the standard device.
 ```
 ID: 548 730 136
-Password: qbf2xy55
+Password: rabzn1sq
 ```
 
 ## Evaluating Swiftest
