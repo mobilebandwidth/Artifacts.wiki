@@ -11,7 +11,7 @@ Below we will introduce the hardware/software configurations of our standard dev
 + 5G Network: China Mobile (around 700 Mbps).
 + 4G Network: China Mobile (around 50 Mbps).
 
-If you want to switch from WiFi networks to 4G/5G networks, just turn off the `WLAN` in the `Settings`. On the other side, if you want to switch from 4G/5G networks to WiFi networks, you can turn of `WLAN` and the device should automatically connect to the Tsinghua-Secure Network.
+If you want to switch from WiFi networks to 4G/5G networks, just turn off the `WLAN` in the `Settings`. On the other side, if you want to switch from 4G/5G networks to WiFi networks, you can turn on `WLAN` and the device should automatically connect to the Tsinghua-Secure Network.
 
 ## Connecting to Standard Device
 
