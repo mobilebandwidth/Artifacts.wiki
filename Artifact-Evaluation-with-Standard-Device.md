@@ -7,11 +7,11 @@ Below we will introduce the hardware/software configurations of our standard dev
 + Model: OXF-AN00
 + Processor: HUAWEI Kirin 990
 + OS: HarmonyOS 2.0.0 (a variant of Android)
-+ WiFi Network: Tsinghua-5G network (public WiFi, WiFi 5, 5-GHz Frequency Band).
++ WiFi Network: Tsinghua-Secure network (public WiFi, WiFi 5, 5-GHz Frequency Band).
 + 5G Network: China Mobile (around 700 Mbps).
 + 4G Network: China Mobile (around 50 Mbps).
 
-Note that we recommend you perform bandwidth tests **under the WiFi network before 4G and 5G networks**. This is because you need the user name and password (which are our private accounts) to log in WiFi network. Thus, if you want to test WiFi again after you turn the WiFi off, please contact us and we will make the WiFi network available for you as soon as possible, and inform you by email.
+If you want to switch from WiFi networks to 4G/5G networks, just turn off the `WLAN` in the `Settings`. On the other side, if you want to switch from 4G/5G networks to WiFi networks, you can turn of `WLAN` and the device should automatically connect to the `Tsinghua-Secure` Network.
 
 ## Connecting to Standard Device
 
