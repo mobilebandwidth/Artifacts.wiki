@@ -1,7 +1,7 @@
 In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made WiFi, 4G, and 5G network available for testing.
 Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
 
-**Tips:** TeamViewer may raise errors such as "Authentication Rejected" from time to time. In this case, please mail us at yangxinlei19971105@gmail.com or linhao-16@outlook.com. We will restart our standard device, and update the password in order to help your remote access for online evaluation.
+**Tips:** TeamViewer may raise errors such as "Authentication Rejected" from time to time. If you have any difficulties in using our standard device through TeamViewer, please mail us at yangxinlei19971105@gmail.com or linhao-16@outlook.com. We will restart our standard device, and update the password in order to help your remote access for online evaluation.
 
 ## Hardware and Software Configurations
 
@@ -17,7 +17,7 @@ If you want to switch from WiFi networks to 4G/5G networks, just turn off the `W
 
 ## Connecting to Standard Device
 
-The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of Teamviewer from the official website, otherwise, you could fail to connect to the standard device.
+The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [TeamViewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of TeamViewer from the official website, otherwise, you could fail to connect to the standard device.
 ```
 ID: 548 730 136
 Password: sjhk26f5
