@@ -37,7 +37,3 @@ To better facilitate your evaluation, we recorded a short video as a tutorial, w
 
 ### Changing Access Type
 Similar to the above, we present detailed video tutorials for changing access types on our devices, which can be found [here](https://www.youtube.com/watch?v=LXAA2zxU0nA).
-
-<div align="center">
-    <img src="https://raw.githubusercontent.com/mobilebandwidth/Artifacts/main/.github/images/origin.jpeg" width="800px">
-</div>
