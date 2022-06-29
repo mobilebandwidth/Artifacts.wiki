@@ -48,7 +48,7 @@
     <img src="https://raw.githubusercontent.com/mobilebandwidth/Artifacts/main/.github/images/Screenshot (9).jpg" width="800px">
 </div>
 
-10. Keep Clicking "Next" until you see the following Interface.
+10. Keep Clicking "Next" until you see the following interface.
 
 <div align="center">
     <img src="https://raw.githubusercontent.com/mobilebandwidth/Artifacts/main/.github/images/Screenshot (14).jpg" width="800px">
