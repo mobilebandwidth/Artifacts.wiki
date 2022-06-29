@@ -18,7 +18,7 @@ If you want to switch from WiFi networks to 4G/5G networks, just turn off the `W
 The standard device is connected to a laptop through a USB 3.0 cable. On the laptop, you can remotely control the mobile device by using [scrcpy](https://github.com/Genymobile/scrcpy). The laptop can be accessed through [Teamviewer](https://www.teamviewer.com/en/) by using the following ID and password. Please download the latest version (15.30.3) of Teamviewer from the official website, otherwise, you could fail to connect to the standard device.
 ```
 ID: 548 730 136
-Password: 5dge2q27
+Password: sjhk26f5
 ```
 
 ## Evaluating Swiftest
