@@ -1,7 +1,7 @@
 In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made WiFi, 4G, and 5G network available for testing.
 Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
 
-**Tips:** TeamViewer may raise errors such as "Authentication Rejected". In this case, please mail us at yangxinlei19971105@gmail.com or linhao-16@outlook.com, and we will restart our standard device and update the password for your connection.
+**Tips:** TeamViewer may raise errors such as "Authentication Rejected" from time to time. In this case, please mail us at yangxinlei19971105@gmail.com or linhao-16@outlook.com. We will restart our standard device, and update the password in order to help your remote access for online evaluation.
 
 ## Hardware and Software Configurations
 
