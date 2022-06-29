@@ -1,5 +1,5 @@
 ## Detailed Instructions
-1. Download Origin from our [cloud disk](https://cloud.tsinghua.edu.cn/d/66f63723feae4adc91d6/).
+1. Download Origin from our [cloud disk](https://drive.google.com/file/d/1-kM04RlJmXzZhDmWq_ZFieEkKR-Zqq3n/view?usp=sharing).
 2. Double click the EXE file and click "Next".
 
 <div align="center">
