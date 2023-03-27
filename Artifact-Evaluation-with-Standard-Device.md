@@ -1,4 +1,4 @@
-***[[Note]] The standard device is not available since December 2022.***
+***[[Note:]] The standard device is not available since December 2022.***
 
 In order to help evaluators better understand Swiftest, we are now deploying a standard device in our lab for artifact evaluation in a remote manner. Currently, we have made WiFi, 4G, and 5G network available for testing.
 Below we will introduce the hardware/software configurations of our standard device, and how you can access and conduct the evaluation on it.
